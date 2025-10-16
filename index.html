@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Welcome to Samburu County</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    /* === GLOBAL STYLES === */
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #fefefe;
+      color: #333;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    h1, h2, h3 {
+      margin-top: 0;
+    }
+
+    /* === HEADER === */
+    header {
+      background-color: #a41e22; /* Samburu red */
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1rem 2rem;
+      color: white;
+    }
+
+    .logo img {
+      height: 60px;
+    }
+
+    nav a {
+      margin: 0 15px;
+      color: white;
+      font-weight: 500;
+    }
+
+    /* === HERO SECTION === */
+    .hero {
+      background: url('images/samburu-hero.jpg') center center/cover no-repeat;
+      height: 80vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-shadow: 1px 1px 4px rgba(0, 0, 0, 0.7);
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 3em;
+      margin-bottom: 20px;
+    }
+
+    .hero .buttons a {
+      background-color: #007acc; /* Blue tone */
+      padding: 0.8em 1.5em;
+      margin: 0 10px;
+      border-radius: 5px;
+      color: white;
+      font-weight: bold;
+      transition: background 0.3s ease;
+    }
+
+    .hero .buttons a:hover {
+      background-color: #005fa3;
+    }
+
+    /* === BODY SECTIONS === */
+    .section {
+      padding: 4rem 2rem;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .section h2 {
+      color: #a41e22;
+      margin-bottom: 2rem;
+    }
+
+    .leadership {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 2rem;
+    }
+
+    .leader-card {
+      flex: 1 1 300px;
+      background: #f4f4f4;
+      padding: 1.5rem;
+      border-radius: 10px;
+      text-align: center;
+    }
+
+    .leader-card img {
+      width: 120px;
+      border-radius: 50%;
+      margin-bottom: 1rem;
+    }
+
+    .services, .projects {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: #ffffff;
+      border: 1px solid #ddd;
+      border-left: 5px solid #a41e22;
+      padding: 1rem;
+      border-radius: 6px;
+      transition: transform 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    /* === FOOTER === */
+    footer {
+      background-color: #333;
+      color: white;
+      padding: 2rem;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+    }
+
+    .footer-info, .footer-social {
+      flex: 1 1 300px;
+      margin-bottom: 1rem;
+    }
+
+    .footer-social a {
+      margin-right: 10px;
+      color: white;
+    }
+
+    .footer-map img {
+      max-width: 100%;
+      height: auto;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- === 1. HEADER === -->
+  <header>
+    <div class="logo">
+      <img src="images/logo.png" alt="Samburu County Logo">
+    </div>
+    <nav>
+      <a href="#">Home</a>
+      <a href="#">About</a>
+      <a href="#">Departments</a>
+      <a href="#">News</a>
+      <a href="#">Contact</a>
+    </nav>
+  </header>
+
+  <!-- === 2. HERO SECTION === -->
+  <section class="hero">
+    <h1>Welcome to Samburu County</h1>
+    <div class="buttons">
+      <a href="#">Learn More</a>
+      <a id="explorebtn" href="#">Explore samburu</a>
+    </div>
+  </section>
+  <!-- === 3a. LEADERSHIP SECTION === -->
+  <section class="section" id="leadership">
+    <h2>County Leadership</h2>
+    <div class="leadership">
+      <div class="leader-card">
+        <img src="images/governor.jpg" alt="Governor Profile">
+        <h3>H.E. John Lekupe</h3>
+        <p>Governor, Samburu County</p>
+        <p>Committed to inclusive development, sustainable pastoralism, and digital transformation.</p>
+      </div>
+      <div class="leader-card">
+        <img src="images/deputy.jpg" alt="Deputy Governor Profile">
+        <h3>H.E. Mary Letoipo</h3>
+        <p>Deputy Governor, Samburu County</p>
+        <p>Championing education access, youth empowerment, and gender equity across the county.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- === 3b. COUNTY SERVICES SECTION === -->
+  <section class="section" id="services">
+    <h2>County Services</h2>
+    <div class="services">
+      <div class="card">
+        <h3>Agriculture & Livestock</h3>
+        <p>Supporting pastoralist livelihoods through veterinary services, market access, and modern farming.</p>
+      </div>
+      <div class="card">
+        <h3>Health Services</h3>
+        <p>Access quality healthcare across our health centres, dispensaries, and referral hospitals.</p>
+      </div>
+      <div class="card">
+        <h3>Education</h3>
+        <p>Investing in classrooms, bursaries, ECDE, and teacher development to empower future generations.</p>
+      </div>
+      <div class="card">
+        <h3>Tourism & Culture</h3>
+        <p>Experience Samburu's rich heritage, wildlife conservancies, and vibrant cultural festivals.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- === 3c. PROJECTS & INITIATIVES SECTION === -->
+  <section class="section" id="projects">
+    <h2>Ongoing Projects & Initiatives</h2>
+    <div class="projects">
+      <div class="card">
+        <h3>AI Access Classrooms</h3>
+        <p>Launching digital learning centres with internet and smart devices across rural schools.</p>
+      </div>
+      <div class="card">
+        <h3>Rural Roads Upgrade</h3>
+        <p>Improving connectivity through gravel roads, culverts, and bridges in remote wards.</p>
+      </div>
+      <div class="card">
+        <h3>New ECDE Centres</h3>
+        <p>Over 30 new Early Childhood Development Centres constructed and staffed countywide.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- === 4. FOOTER & CONTACT US === -->
+  <footer>
+    <div class="footer-info">
+      <h3>Contact Us</h3>
+      <p>Email: info@samburu.go.ke</p>
+      <p>Phone: +254 712 345 678</p>
+    </div>
+    <div class="footer-social">
+      <h3>Follow Us</h3>
+      <a href="#">Facebook</a>
+      <a href="#">Twitter</a>
+      <a href="#">YouTube</a>
+    </div>
+    </footer>
+    <script src="js/script.js"></script>
+    </body>
+    </html>

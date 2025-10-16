@@ -1,0 +1,152 @@
+/* === GENERAL STYLES === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background-color: #fff;
+}
+
+/* === THEME COLORS === */
+:root {
+  --red: #b71c1c;
+  --white: #ffffff;
+  --black: #212121;
+  --blue: #1976d2;
+  --earth: #8d6e63;
+}
+
+/* === HEADER === */
+.main-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: var(--red);
+  padding: 10px 40px;
+  color: var(--white);
+}
+.logo img {
+  height: 60px;
+}
+.main-nav ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+.main-nav a {
+  color: var(--white);
+  text-decoration: none;
+  font-weight: bold;
+}
+
+/* === HERO SECTION === */
+.hero {
+  background: url('../images/samburu-hero.jpg') no-repeat center center/cover;
+  height: 80vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--white);
+  text-align: center;
+  padding: 0 20px;
+}
+.hero-content h1 {
+  font-size: 3rem;
+}
+.hero-buttons {
+  margin-top: 20px;
+}
+.btn {
+  background-color: var(--blue);
+  color: white;
+  padding: 12px 24px;
+  margin: 0 10px;
+  text-decoration: none;
+  border-radius: 4px;
+}
+.btn-alt {
+  background-color: var(--earth);
+}
+
+/* === LEADERSHIP SECTION === */
+.leadership {
+  padding: 40px 20px;
+  text-align: center;
+}
+.leaders {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 20px;
+}
+.leader-card img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+}
+.leader-card h3 {
+  margin: 10px 0 5px;
+}
+
+/* === SERVICES SECTION === */
+.services {
+  background-color: #f5f5f5;
+  padding: 40px 20px;
+  text-align: center;
+}
+.service-cards {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+.service-card {
+  background-color: var(--white);
+  border: 1px solid #ddd;
+  padding: 20px;
+  width: 200px;
+  margin: 10px;
+  border-left: 6px solid var(--blue);
+}
+
+/* === PROJECTS SECTION === */
+.projects {
+  padding: 40px 20px;
+}
+.project-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.project-card {
+  border: 1px solid #ddd;
+  padding: 20px;
+  border-left: 6px solid var(--earth);
+  background-color: #fffaf0;
+}
+
+/* === FOOTER === */
+.main-footer {
+  background-color: var(--black);
+  color: var(--white);
+  display: flex;
+  justify-content: space-between;
+  padding: 40px 20px;
+  flex-wrap: wrap;
+}
+.footer-contact {
+  flex: 1;
+  min-width: 250px;
+}
+.footer-map img {
+  width: 200px;
+}
+.socials a {
+  color: var(--white);
+  text-decoration: none;
+  margin-right: 10px;
+}
